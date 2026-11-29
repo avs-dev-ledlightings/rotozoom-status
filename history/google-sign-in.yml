@@ -1,7 +1,7 @@
 url: https://accounts.google.com/.well-known/openid-configuration
 status: up
 code: 200
-responseTime: 25
-lastUpdated: 2026-11-28T04:29:30.731Z
+responseTime: 53
+lastUpdated: 2026-11-29T03:28:22.646Z
 startTime: 2026-06-26T12:53:15.568Z
 generator: Upptime <https://github.com/upptime/upptime>
