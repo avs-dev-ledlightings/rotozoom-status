@@ -1,7 +1,7 @@
 url: https://api.stripe.com/v1/balance
 status: up
 code: 401
-responseTime: 109
-lastUpdated: 2026-12-13T09:53:36.283Z
+responseTime: 127
+lastUpdated: 2026-12-14T10:28:03.474Z
 startTime: 2026-06-26T12:53:15.144Z
 generator: Upptime <https://github.com/upptime/upptime>
